@@ -17,7 +17,7 @@ Particolare attenzione è stata dedicata all’adattabilità su diversi disposit
 
 ---
 
-Per avviare i progetti utilizza `go-live server`
+Per avviare i progetti ho utilizzato `go-live server`
 
 ---
 
